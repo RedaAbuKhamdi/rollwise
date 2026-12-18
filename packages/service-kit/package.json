@@ -1,0 +1,14 @@
+{
+  "name": "@rollwise/service-kit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@rollwise/contracts": "workspace:*",
+    "fastify": "5.12.10",
+    "pg": "8.23.1",
+    "redis": "6.4.0",
+    "zod": "4.6.7"
+  }
+}

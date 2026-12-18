@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Private planning documents. They include hosting details, so they stay off the public repository.
+/specs/

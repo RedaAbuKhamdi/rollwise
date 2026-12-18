@@ -1,0 +1,20 @@
+{
+  "app.tagline": "Every move, well played.",
+  "error.internal": "Something broke on our side. Please try again in a moment.",
+  "error.invalid_request": "That request was not valid. Check what you entered and try again.",
+  "error.not_found": "We could not find that.",
+  "error.rate_limited": "Too many attempts. Wait a moment, then try again.",
+  "status.degraded_one": "{{count}} party member is unconscious. Someone fetch a healing potion.",
+  "status.degraded_other": "{{count}} party members are unconscious. Someone fetch a cleric.",
+  "status.loading": "Rolling initiative…",
+  "status.ok": "The whole party is awake and ready for adventure.",
+  "status.retry": "Try again",
+  "status.service.assets": "Assets",
+  "status.service.game": "Game session",
+  "status.service.identity": "Identity",
+  "status.service.rooms": "Rooms",
+  "status.title": "Party status",
+  "status.unreachable": "Cannot reach the server. Check your connection and try again.",
+  "status.value.down": "Down",
+  "status.value.up": "Up"
+}

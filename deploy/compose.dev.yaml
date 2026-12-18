@@ -1,0 +1,8 @@
+# Development only: lets services running outside Docker reach the databases.
+services:
+  postgres:
+    ports: ["127.0.0.1:5432:5432"]
+    networks: [edge, internal]
+  redis:
+    ports: ["127.0.0.1:6379:6379"]
+    networks: [edge, internal]

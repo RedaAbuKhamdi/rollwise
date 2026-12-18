@@ -1,0 +1,15 @@
+/* BRAND-2: the only place where colors and fonts are defined. */
+:root {
+  --night: #0f1730;
+  --panel: #1a2547;
+  --raised: #263463;
+  --border: #7482b0;
+  --cream: #f6efdc;
+  --muted: #b4bcd6;
+  --gold: #e8b64c;
+  --success: #6fcf97;
+  --warning: #f2994a;
+  --danger: #ff8a80;
+  --font: system-ui, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+}

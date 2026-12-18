@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--cream);
+  font: 1rem/1.5 var(--font);
+}
+
+main {
+  max-width: 32rem;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  margin: 0;
+  color: var(--gold);
+  font: 700 3rem/1.1 var(--font-display);
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.tagline {
+  margin: 0.5rem 0 2rem;
+  color: var(--muted);
+}
+
+.panel {
+  padding: 1.25rem;
+  background: var(--panel);
+  border-radius: 0.75rem;
+}
+
+.panel p {
+  margin: 0;
+}
+
+.services {
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.services li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--raised);
+}
+
+.up {
+  color: var(--success);
+}
+
+.down {
+  color: var(--danger);
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1.25rem;
+  background: var(--gold);
+  color: var(--night);
+  border: 0;
+  border-radius: 0.5rem;
+  font: 600 1rem/1.5 var(--font);
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--cream);
+  outline-offset: 2px;
+}

@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+  - services/*
+  - plugins/*
+
+# SEC-13: exact versions only.
+saveExact: true
+
+# SEC-13: packages may not run install scripts unless allowed here.
+allowBuilds:
+  # Only a speed optimization; esbuild works without it.
+  esbuild: false
